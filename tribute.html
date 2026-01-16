@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Michael Joseph Jackson</title>
+   <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: rgb(32, 5, 5);
+    }
+    header {
+        background-color: rgb(32, 5, 5);
+        color: #ffe38f;
+        text-align: center;
+        padding: 20px;
+        font-family: cursive;
+    }
+    .content {
+        max-width: 900px;
+        margin: 30px auto;
+        background-color: rgb(32, 5, 5);
+        color: #ffe38f;
+        padding: 20px;
+        border-radius: 8px;
+    }
+    .bio-container {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+    }
+    .bio-container img {
+        width: 200px;
+        height: auto;
+        border-radius: 10px;
+    }
+    .bio-text {
+        flex: 1;
+    }
+    .music-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.music-section h2 {
+    color: #ffe38f;
+    margin-bottom: 20px;
+}
+
+.music-card {
+    max-width: 600px;
+    margin: auto;
+    background-color: rgb(32, 5, 5);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.music-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.music-info {
+    flex: 1;
+    text-align: left;
+}
+
+.music-info h3 {
+    margin: 0;
+    color: #ffe38f;
+    font-size: 22px;
+}
+
+.music-info p {
+    margin: 6px 0 15px;
+    color: #e6d27a;
+    font-size: 14px;
+}
+
+audio {
+    width: 100%;
+    border-radius: 20px;
+}
+
+    .achievements {
+        background-color: #ffe38f;
+        color: rgb(32, 5, 5);
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        margin-top: 40px;
+    }
+    .achievements h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    .achievements ul {
+        list-style-type: disc;
+        padding-left: 20px;
+    }
+    .achievements li {
+        margin-bottom: 10px;
+    }
+    footer {
+        background-color: rgb(32, 5, 5);
+        color: #ffe38f;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+    @media (max-width: 1000px) {
+        .bio-container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .bio-container img {
+            margin: auto;
+        }
+    }
+   </style>
+</head>
+<body>
+
+    <header>
+        <h1>Michael Joseph Jackson</h1>
+    </header>
+    <div class="content">
+        <section class="biography">
+            <div class="bio-container">
+                <img src="_.jpeg" alt="Michael Jackson">
+
+                <div class="bio-text">
+                    <h2>About Michael Jackson</h2>
+                    <p>
+                       <b>Widely known as the “King of Pop”, </b> Michael Jackson was an American singer, dancer and songwriter. <br><br>
+                        He began his career as a child with the Jackson 5 and later became one of the most influential solo artists in history.
+                        His albums Thriller, Bad, and Dangerous broke numerous records worldwide.<br><br>
+                        Michael Jackson was famous for his unique voice, iconic dance moves like the moonwalk and innovative music videos.<br><br>
+                        He played a major role in shaping modern pop music and global pop culture.<br><br>
+                        He also supported many humanitarian causes and charities.<br><br>
+                        <b>Michael Jackson passed away in 2009, but his legacy continues to inspire artists around the world.</b>
+                    </p>
+                    <section class="music-section">
+    <h2>Music</h2>
+
+    <div class="music-card">
+        <img src="mic2.jpg" alt="Billie Jean Album Art">
+
+        <div class="music-info">
+            <h3>Billie Jean</h3>
+            <p>Michael Jackson</p>
+
+            <audio controls>
+                <source src="billie_jean.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+    </div>
+</section>
+
+                </div>
+            </div>
+        </section>
+        <section class="achievements">
+            <h2>Achievements</h2>
+            <ul>
+                <li>Won 13 Grammy Awards, including 8 in a single night</li>
+                <li>Thriller became the best-selling album of all time</li>
+                <li>First Black artist to receive heavy rotation on MTV</li>
+                <li>Inducted twice into the Rock and Roll Hall of Fame</li>
+            </ul>
+        </section>
+    </div>
+    <footer>
+        <p>Created by Aditya Yadav | BTech CSE 2025-2029</p>
+    </footer>
+
+</body>
+</html>
